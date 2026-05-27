@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bunx tsc --noEmit 1>&2",
+            "timeout": 30,
+            "statusMessage": "Type checking..."
+          }
+        ]
+      }
+    ]
+  }
+}
